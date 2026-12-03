@@ -6,7 +6,7 @@ const crypto = require('crypto');
 
 // ---------- config ----------
 const PORT = process.env.PORT || 3000;
-const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
+const DATA_DIR = process.env.DATA_DIR || (process.env.VERCEL ? '/tmp/crumb-data' : path.join(__dirname, 'data'));
 const UP_DIR = path.join(DATA_DIR, 'uploads');
 const DB_FILE = path.join(DATA_DIR, 'db.json');
 const SECRET_FILE = path.join(DATA_DIR, 'secret');
@@ -262,4 +262,8 @@ function sweep() {
 }
 sweep(); setInterval(sweep, 60e3).unref();
 
-app.listen(PORT, () => console.log(`crumb running at http://localhost:${PORT}`));
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => console.log(`crumb running at http://localhost:${PORT}`));
+}
+
+module.exports = app;
