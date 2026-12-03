@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script src="/theme.js"></script>
+<title>crumb • my codes</title>
+</head>
+<body>
+<header>
+  <a class="logo" href="/"><i></i>crumb</a>
+  <nav><a href="/me" aria-current="page">my codes</a></nav>
+</header>
+<main>
+  <div class="list">
+    <h1>my codes</h1>
+    <p class="sub">Snippets you shared from this browser. Clearing site data removes this list, not the snippets.</p>
+    <input type="search" id="search" placeholder="Search by title, language or code" aria-label="Search" hidden>
+    <div id="items"></div>
+    <div class="gone" id="gone" hidden><span id="goneText"></span><button class="btn small" id="clear" type="button">clear</button></div>
+  </div>
+</main>
+<footer class="credit">made by <a href="https://github.com/shreyasashokshetty" target="_blank" rel="noopener">shreyasashokshetty</a></footer>
+<script src="/common.js"></script>
+<script src="/me.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "crumb",
+  "version": "1.0.0",
+  "author": "shreyasashokshetty",
+  "description": "Minimal code, file and image sharing.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}
